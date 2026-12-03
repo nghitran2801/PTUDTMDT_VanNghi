@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trang tổng hợp bài thực hành Lab 04 – CSS Cơ Bản của Trần Ngọc Vân Nghi (MSSV: 87242020355), học phần Phát triển ứng dụng Thương mại điện tử tại UEH." />
+  <title>Lab 04 – CSS Cơ Bản | Trần Ngọc Vân Nghi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="topbar" aria-label="Điều hướng chính">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge">LAB 04</span>
+        <span>CSS Cơ Bản · UEH</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#bai-tap">Danh sách Exercise</a></li>
+        <li><a href="#kien-thuc">Kiến thức đã học</a></li>
+        <li><a href="#tu-danh-gia">Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div class="avatar-wrap">
+        <img src="images/avatar.jpg" alt="Ảnh đại diện của Trần Ngọc Vân Nghi" />
+      </div>
+      <div>
+        <span class="hero-eyebrow">Chương 3 · Phát triển ứng dụng Thương mại điện tử</span>
+        <h1>Trần Ngọc Vân Nghi</h1>
+        <p class="hero-subtitle">
+          Portfolio tổng hợp quá trình thực hành <strong>Lab 04 – Introduction to CSS</strong> (13 bài tập từ Exercise 4.1 đến Exercise 4.13) và định hướng vận dụng CSS vào thiết kế giao diện website thương mại điện tử.
+        </p>
+        <div class="profile-meta">
+          <span class="meta-pill"><strong>MSSV:</strong> 87242020355</span>
+          <span class="meta-pill"><strong>Lớp học phần:</strong> 26C3INF50902701</span>
+          <span class="meta-pill"><strong>Trường:</strong> Đại học Kinh tế TP.HCM (UEH)</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#bai-tap">Xem 13 bài Exercise</a>
+          <a class="btn btn-ghost" href="https://github.com/nghitran2801" target="_blank" rel="noopener noreferrer">GitHub cá nhân</a>
+          <a class="btn btn-ghost" href="https://github.com/nghitran2801/PTUDTMDT_VanNghi" target="_blank" rel="noopener noreferrer">Repository GitHub</a>
+          <a class="btn btn-ghost" href="../index.html">Về trang CV chính</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 4.2 Giới thiệu về bài thực hành -->
+    <section class="card-section" id="gioi-thieu">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Tổng quan</span>
+          <h2>Giới thiệu về bài thực hành Lab 04</h2>
+        </div>
+        <span class="section-note">Lab 04: Introduction to CSS</span>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p>
+            Bài thực hành <strong>Lab 04 – CSS Cơ Bản</strong> nhằm xây dựng nền tảng vững chắc về cách tách biệt cấu trúc nội dung (HTML) khỏi lớp trình bày giao diện (CSS). Thông qua 13 bài tập tuần tự trên dự án mẫu <em>Share Your Travels</em>, tôi rèn luyện từ những thao tác cơ bản như nhúng mã CSS đến các kỹ thuật chuyên sâu hơn như hệ thống bộ chọn, cơ chế Cascade/Specificity, mô hình hộp (Box Model), xử lý ảnh nền và tối ưu kiểu chữ.
+          </p>
+          <p>
+            Trong phát triển website hiện đại—đặc biệt là các hệ thống thương mại điện tử—CSS giữ vai trò then chốt giúp định hình bản sắc thị giác, tổ chức bố cục trực quan, nâng cao khả năng đọc và tạo ra trải nghiệm tương tác nhất quán cho người dùng trên nhiều kích thước màn hình.
+          </p>
+        </div>
+        <div class="intro-stats" aria-label="Thống kê bài thực hành">
+          <div class="stat-box">
+            <span class="stat-value">13</span>
+            <span class="stat-label">Bài Exercise hoàn chỉnh</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Nhóm kỹ năng CSS</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Đường dẫn &amp; ảnh hoạt động</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">Pages</span>
+            <span class="stat-label">Triển khai GitHub Pages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.3 Danh sách và liên kết đến các Exercise -->
+    <section class="card-section" id="bai-tap">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Thực hành chi tiết</span>
+          <h2>Danh sách và liên kết đến các Exercise</h2>
+        </div>
+        <span class="section-note">Nhấn vào từng bài để xem kết quả trực tiếp trên trình duyệt</span>
+      </div>
+
+      <div class="groups-stack">
+        <!-- Nhóm 1 -->
+        <div class="group-block">
+          <div class="group-head">
+            <div class="group-title">
+              <span class="group-badge">Exercise 4.1 – 4.3</span>
+              <h3>Adding Styles, Embedded &amp; External Style Sheets</h3>
+            </div>
+          </div>
+          <div class="exercise-grid">
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.1</span>
+                <h4>Adding Styles (Inline)</h4>
+                <p>Áp dụng thuộc tính <code>style</code> nội tuyến trực tiếp lên thẻ <code>&lt;h1&gt;</code> để thay đổi màu chữ và màu nền.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise01/lab04-exercise01.html">Mở Exercise 4.1 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.2</span>
+                <h4>Embedded Style Sheets</h4>
+                <p>Khai báo quy tắc CSS trong thẻ <code>&lt;style&gt;</code> ở <code>&lt;head&gt;</code> và quan sát thứ tự ghi đè với inline style.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise02/lab04-exercise02.html">Mở Exercise 4.2 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.3</span>
+                <h4>External Style Sheets</h4>
+                <p>Tách riêng file <code>lab04-exercise03.css</code> và liên kết bằng thẻ <code>&lt;link&gt;</code> để quản lý giao diện tập trung.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise03/lab04-exercise03.html">Mở Exercise 4.3 &rarr;</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Nhóm 2 -->
+        <div class="group-block">
+          <div class="group-head">
+            <div class="group-title">
+              <span class="group-badge">Exercise 4.4 – 4.7</span>
+              <h3>CSS Selectors</h3>
+            </div>
+          </div>
+          <div class="exercise-grid">
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.4</span>
+                <h4>Element, Class &amp; ID Selectors</h4>
+                <p>Định dạng chọn lọc bằng bộ chọn phần tử, <code>id="reviews"</code> và lớp <code>.first</code> cho khu vực bình luận.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise04/lab04-exercise04.html">Mở Exercise 4.4 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.5</span>
+                <h4>Attribute Selectors</h4>
+                <p>Sử dụng bộ chọn thuộc tính <code>[title^="Calgary"]</code> để so khớp tiền tố giá trị thuộc tính ảnh.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise05/lab04-exercise05.html">Mở Exercise 4.5 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.6</span>
+                <h4>Pseudo Selectors &amp; Lists</h4>
+                <p>Tạo trạng thái liên kết <code>:link</code>, <code>:visited</code>, <code>:hover</code> và dàn thanh điều hướng ngang từ danh sách <code>ul</code>.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise06/lab04-exercise06.html">Mở Exercise 4.6 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.7</span>
+                <h4>Contextual Selectors</h4>
+                <p>Vận dụng bộ chọn anh em cùng cấp (General Sibling Selector <code>h3~p</code>) để tô màu theo ngữ cảnh DOM.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise07/lab04-exercise07.html">Mở Exercise 4.7 &rarr;</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Nhóm 3 -->
+        <div class="group-block">
+          <div class="group-head">
+            <div class="group-title">
+              <span class="group-badge">Exercise 4.8 – 4.10</span>
+              <h3>CSS Cascade, Box Model &amp; Background Style</h3>
+            </div>
+          </div>
+          <div class="exercise-grid">
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.8</span>
+                <h4>CSS Cascade</h4>
+                <p>Kiểm chứng nguyên tắc kế thừa, thứ tự khai báo và độ ưu tiên Specificity giữa element, class và ID.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise08/lab04-exercise08.html">Mở Exercise 4.8 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.9</span>
+                <h4>Borders, Margins &amp; Padding</h4>
+                <p>Áp dụng CSS Reset đầu trang và tùy chỉnh khoảng cách, viền, màu nền cho khung ảnh <code>figure</code>.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise09/lab04-exercise09.html">Mở Exercise 4.9 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.10</span>
+                <h4>Background Style &amp; Sprite</h4>
+                <p>Định dạng hộp chia sẻ bằng ảnh nền lặp ngang gradient và cắt icon biểu tượng với kỹ thuật CSS Sprite.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise10/lab04-exercise10.html">Mở Exercise 4.10 &rarr;</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Nhóm 4 -->
+        <div class="group-block">
+          <div class="group-head">
+            <div class="group-title">
+              <span class="group-badge">Exercise 4.11 – 4.13</span>
+              <h3>CSS Font Sizes, CSS Fonts &amp; CSS Paragraphs</h3>
+            </div>
+          </div>
+          <div class="exercise-grid">
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.11</span>
+                <h4>CSS Font Sizes</h4>
+                <p>Thiết lập hệ thống cỡ chữ linh hoạt kết hợp đơn vị <code>px</code> (dự phòng) và đơn vị tương đối <code>rem</code>.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise11/lab04-exercise11.html">Mở Exercise 4.11 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.12</span>
+                <h4>CSS Fonts (Google Fonts)</h4>
+                <p>Tích hợp phông chữ trực tuyến <em>Lobster</em> và <em>Lato</em> từ Google Fonts qua HTTPS cho tiêu đề và văn bản.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise12/lab04-exercise12.html">Mở Exercise 4.12 &rarr;</a>
+            </article>
+
+            <article class="exercise-card">
+              <div>
+                <span class="ex-code">Exercise 4.13</span>
+                <h4>CSS Paragraphs</h4>
+                <p>Tinh chỉnh bố cục chữ với <code>text-align</code>, <code>text-indent</code>, <code>line-height</code>, <code>letter-spacing</code> và <code>text-shadow</code>.</p>
+              </div>
+              <a class="ex-link" href="Lab04/Exercise13/lab04-exercise13.html">Mở Exercise 4.13 &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.4 Những kiến thức và kỹ năng đã học được -->
+    <section class="card-section" id="kien-thuc">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Thu hoạch chuyên môn</span>
+          <h2>Những kiến thức và kỹ năng đã học được</h2>
+        </div>
+        <span class="section-note">Tổng hợp từ 13 bài thực hành Lab 04</span>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <h3>Ba phương thức tích hợp CSS</h3>
+          <p>Hiểu rõ phạm vi ảnh hưởng và ưu nhược điểm của CSS nội tuyến (inline), CSS nhúng (embedded) và file CSS ngoài (external), từ đó biết cách tổ chức mã nguồn sạch và dễ bảo trì cho website nhiều trang.</p>
+        </div>
+        <div class="skill-item">
+          <h3>Hệ thống bộ chọn linh hoạt</h3>
+          <p>Nắm vững cách nhắm mục tiêu phần tử chính xác mà không cần lạm dụng thêm thẻ thừa, kết hợp từ bộ chọn phần tử, class, id đến bộ chọn thuộc tính, trạng thái pseudo-class và quan hệ anh em theo ngữ cảnh.</p>
+        </div>
+        <div class="skill-item">
+          <h3>Nguyên tắc Cascade &amp; Specificity</h3>
+          <p>Biết cách trình duyệt tính trọng số ưu tiên khi có nhiều quy tắc cùng tác động lên một phần tử, giúp dự đoán đúng màu sắc/kiểu dáng hiển thị và xử lý nhanh lỗi xung đột định dạng.</p>
+        </div>
+        <div class="skill-item">
+          <h3>Làm chủ CSS Box Model &amp; Reset</h3>
+          <p>Chủ động chuẩn hóa khoảng trắng mặc định của trình duyệt bằng CSS Reset, đồng thời cân chỉnh hài hòa giữa nội dung, vùng đệm (padding), đường viền (border) và lề ngoài (margin).</p>
+        </div>
+        <div class="skill-item">
+          <h3>Xử lý nền &amp; tối ưu ảnh bằng Sprite</h3>
+          <p>Kết hợp màu nền dự phòng, ảnh nền lặp ngang gradient, bo góc và kỹ thuật cắt tọa độ <code>background-position</code> từ ảnh sprite giúp giảm số lượt tải tài nguyên và tăng tốc trang web.</p>
+        </div>
+        <div class="skill-item">
+          <h3>Typography &amp; trình bày đoạn văn</h3>
+          <p>Thiết kế hệ thống phân cấp chữ rõ ràng bằng đơn vị <code>rem</code>, nhúng Google Fonts hợp lý và tinh chỉnh giãn dòng, thụt đầu dòng, đổ bóng chữ để nâng cao khả năng đọc trên nhiều thiết bị.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 Tự đánh giá sau khi hoàn thành (khoảng 135 từ) -->
+    <section class="card-section" id="tu-danh-gia">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Tự đánh giá</span>
+          <h2>Tổng kết và liên hệ ứng dụng Thương mại điện tử</h2>
+        </div>
+        <span class="section-note">Đánh giá cá nhân sau khi hoàn thành Lab 04</span>
+      </div>
+      <div class="reflection-box">
+        <p>
+          Hoàn thành Lab 04 giúp tôi nắm chắc cách tổ chức External CSS, vận dụng đa dạng bộ chọn, kiểm soát Box Model và xây dựng hệ thống typography nhất quán. Trong đó, Exercise 4.8 về Cascade/Specificity và Exercise 4.10 về CSS Sprite là thử thách thú vị nhất vì đòi hỏi hiểu sâu cơ chế ưu tiên quy tắc cũng như cách căn tọa độ ảnh nền chính xác. Những kỹ thuật này có thể ứng dụng trực tiếp vào website thương mại điện tử như thiết kế trang chủ, thẻ sản phẩm rõ ràng, menu điều hướng có hiệu ứng hover trực quan, làm nổi bật nút mua hàng và trình bày khu vực đánh giá khách hàng dễ đọc. Thời gian tới, tôi sẽ tiếp tục rèn luyện CSS Flexbox, Grid và Responsive nâng cao để tối ưu trải nghiệm mua sắm trên di động.
+        </p>
+        <div class="ecom-tags">
+          <span class="ecom-tag">Giao diện trang chủ TMĐT</span>
+          <span class="ecom-tag">Thẻ sản phẩm &amp; nút mua hàng</span>
+          <span class="ecom-tag">Menu điều hướng &amp; Hover</span>
+          <span class="ecom-tag">Khu vực đánh giá khách hàng</span>
+          <span class="ecom-tag">Trải nghiệm người dùng (UX)</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Trần Ngọc Vân Nghi (87242020355) · Lớp 26C3INF50902701 · Phát triển ứng dụng TMĐT (UEH)</p>
+    <div class="footer-links">
+      <a href="#top">Lên đầu trang</a>
+      <a href="https://github.com/nghitran2801/PTUDTMDT_VanNghi" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      <a href="https://nghitran2801.github.io/PTUDTMDT_VanNghi/CSS-CoBan/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
+      <a href="../index.html">Trang CV gốc</a>
+    </div>
+  </footer>
+</body>
+</html>
