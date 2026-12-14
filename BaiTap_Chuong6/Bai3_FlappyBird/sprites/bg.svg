@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 480" width="350" height="480">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="82%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="350" height="480" fill="url(#skyGrad)"/>
+
+  <!-- Warm sun -->
+  <circle cx="280" cy="95" r="55" fill="url(#sunGlow)"/>
+  <circle cx="280" cy="95" r="22" fill="#fffbeb"/>
+
+  <!-- Soft clouds -->
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="75" cy="95" rx="34" ry="14"/>
+    <ellipse cx="55" cy="99" rx="22" ry="11"/>
+    <ellipse cx="95" cy="99" rx="24" ry="11"/>
+
+    <ellipse cx="220" cy="155" rx="40" ry="15"/>
+    <ellipse cx="196" cy="160" rx="25" ry="11"/>
+    <ellipse cx="246" cy="160" rx="24" ry="10"/>
+
+    <ellipse cx="95" cy="220" rx="28" ry="11"/>
+    <ellipse cx="115" cy="223" rx="20" ry="9"/>
+  </g>
+
+  <!-- Distant hills -->
+  <path d="M0 390 Q85 335 180 375 T350 365 L350 480 L0 480 Z" fill="#93c5fd" opacity="0.65"/>
+  <path d="M0 415 Q110 365 220 400 T350 395 L350 480 L0 480 Z" fill="#60a5fa" opacity="0.55"/>
+
+  <!-- Cozy village silhouettes -->
+  <g fill="#475569" opacity="0.45">
+    <rect x="20" y="395" width="32" height="45"/>
+    <polygon points="15,395 36,375 57,395"/>
+    <rect x="85" y="405" width="40" height="35"/>
+    <polygon points="80,405 105,385 130,405"/>
+    <rect x="210" y="390" width="36" height="50"/>
+    <polygon points="205,390 228,370 251,390"/>
+    <rect x="285" y="402" width="44" height="38"/>
+    <polygon points="280,402 307,382 334,402"/>
+  </g>
+
+  <!-- Ground strip -->
+  <rect x="0" y="445" width="350" height="35" fill="#4d7c0f"/>
+  <rect x="0" y="445" width="350" height="7" fill="#84cc16"/>
+  <rect x="0" y="452" width="350" height="3" fill="#3f6212"/>
+</svg>

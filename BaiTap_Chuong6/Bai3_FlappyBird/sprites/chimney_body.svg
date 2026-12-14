@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40" width="60" height="40">
+  <defs>
+    <linearGradient id="brickShade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mortar background -->
+  <rect x="0" y="0" width="60" height="40" fill="#d6ccc2"/>
+
+  <!-- Row 1 bricks -->
+  <rect x="2" y="2" width="26" height="16" rx="1" fill="#b44c3a"/>
+  <rect x="31" y="2" width="27" height="16" rx="1" fill="#a23f2e"/>
+
+  <!-- Row 2 staggered bricks -->
+  <rect x="2" y="21" width="13" height="17" rx="1" fill="#9c3b2b"/>
+  <rect x="18" y="21" width="25" height="17" rx="1" fill="#bc5340"/>
+  <rect x="46" y="21" width="12" height="17" rx="1" fill="#9f3e2d"/>
+
+  <!-- Subtle brick highlights -->
+  <rect x="3" y="3" width="24" height="3" fill="#d97762" opacity="0.35"/>
+  <rect x="32" y="3" width="25" height="3" fill="#d97762" opacity="0.25"/>
+  <rect x="19" y="22" width="23" height="3" fill="#d97762" opacity="0.35"/>
+
+  <!-- Cylindrical 3D shading overlay -->
+  <rect x="0" y="0" width="60" height="40" fill="url(#brickShade)"/>
+
+  <!-- Crisp left & right borders -->
+  <rect x="0" y="0" width="2.5" height="40" fill="#4a1d15"/>
+  <rect x="57.5" y="0" width="2.5" height="40" fill="#4a1d15"/>
+</svg>

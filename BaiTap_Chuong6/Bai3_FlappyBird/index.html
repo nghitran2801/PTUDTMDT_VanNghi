@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Game Flappy Bird bằng HTML, CSS và jQuery</title>
+        <link href="css/style.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="container">
+            <span id="level">Level: 1</span>
+            <span id="score">0</span>
+
+            <div id="bird"></div>
+            <div id="pole_1" class="pole"></div>
+            <div id="pole_2" class="pole"></div>
+
+            <button id="play_btn" type="button">
+                <span class="play-title">Click vào để chơi</span>
+                <span class="play-hint">Giữ / nhấn phím mũi tên xuống (↓) để bay lên</span>
+            </button>
+
+            <div id="game_over_msg" class="overlay-msg">
+                <h2>THUA CUỘC!</h2>
+                <p>Bạn đã va chạm chướng ngại vật.</p>
+            </div>
+
+            <div id="win_msg" class="overlay-msg win">
+                <h2>CHIẾN THẮNG!</h2>
+                <p>Xuất sắc! Bạn đã đạt 50 điểm!</p>
+            </div>
+        </div>
+
+        <button id="restart_btn" type="button">Chơi lại</button>
+
+        <div class="controls-note">
+            Điều khiển: Nhấn / giữ phím <strong>↓ (Arrow Down)</strong> để chim bay lên &bull;
+            Mốc Level: <strong>5</strong> (Lv 2), <strong>20</strong> (Lv 3), <strong>40</strong> (Lv 4), <strong>50</strong> (Chiến thắng)
+        </div>
+
+        <script src="js/jquery.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>
