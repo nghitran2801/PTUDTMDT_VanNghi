@@ -1,0 +1,20 @@
+@using System.Linq
+@using _87242020355_TranNgocVanNghi.Extension
+@using _87242020355_TranNgocVanNghi.Models
+
+@{
+    var hoaDon = Context.Session.Get<HoaDon>("HoaDon");
+    var tongSoLuong = hoaDon?.ChiTietHoaDons?.Sum(ct => ct.SoLuong) ?? 0;
+    var tongTien = hoaDon?.TongTien ?? 0;
+}
+
+<div class="d-flex align-items-center ms-2">
+    <a asp-controller="Movies" asp-action="Cart" class="btn btn-outline-primary btn-sm d-flex align-items-center gap-2">
+        <span>Giỏ hàng</span>
+        <span class="badge bg-danger rounded-pill">@tongSoLuong</span>
+        @if (tongTien > 0)
+        {
+            <span class="small fw-semibold text-dark d-none d-lg-inline">(@tongTien.ToString("N0")đ)</span>
+        }
+    </a>
+</div>

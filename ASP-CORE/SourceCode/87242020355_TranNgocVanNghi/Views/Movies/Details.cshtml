@@ -1,0 +1,34 @@
+@model _87242020355_TranNgocVanNghi.Models.Movie
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+    var imgPath = string.IsNullOrWhiteSpace(Model.PicturePath) ? "/images/no-image.jpg" : Model.PicturePath;
+}
+
+<h2 class="mb-3">Chi tiết sản phẩm</h2>
+<hr />
+<div class="row g-4">
+    <div class="col-md-5">
+        <img src="@imgPath" alt="@Model.Title" class="img-fluid rounded shadow-sm w-100" style="max-height: 360px; object-fit: cover;" />
+    </div>
+    <div class="col-md-7">
+        <span class="badge bg-info text-dark mb-2">@Model.GenreObj?.Name</span>
+        <h3 class="fw-bold">@Model.Title</h3>
+        <p class="fs-4 fw-bold text-danger">@Model.Price.ToString("N0") VNĐ</p>
+        <dl class="row">
+            <dt class="col-sm-4">Ngày phát hành</dt>
+            <dd class="col-sm-8">@Model.ReleaseDate.ToString("dd/MM/yyyy")</dd>
+
+            <dt class="col-sm-4">Đánh giá</dt>
+            <dd class="col-sm-8 text-warning fw-semibold">@Model.Rating / 5 ★</dd>
+
+            <dt class="col-sm-4">Mô tả</dt>
+            <dd class="col-sm-8">@(string.IsNullOrWhiteSpace(Model.Description) ? "Đang cập nhật" : Model.Description)</dd>
+        </dl>
+        <div class="d-flex gap-2 mt-3">
+            <a asp-action="AddToCart" asp-route-id="@Model.ID" class="btn btn-success">Mua ngay</a>
+            <a asp-action="Edit" asp-route-id="@Model.ID" class="btn btn-outline-primary">Chỉnh sửa</a>
+            <a asp-action="Index" class="btn btn-outline-secondary">Quay lại</a>
+        </div>
+    </div>
+</div>

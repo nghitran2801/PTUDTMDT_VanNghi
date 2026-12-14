@@ -1,0 +1,91 @@
+@model _87242020355_TranNgocVanNghi.Models.ShippingDetail
+@using _87242020355_TranNgocVanNghi.Models
+
+@{
+    ViewData["Title"] = "Thanh toán đơn hàng";
+    var hoaDon = ViewBag.HoaDon as HoaDon;
+}
+
+<h2 class="mb-3">Thông tin giao hàng &amp; Thanh toán</h2>
+<hr />
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+                <h5 class="card-title fw-bold mb-3">Thông tin người nhận</h5>
+                <form asp-action="Checkout" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Name" class="form-label fw-semibold"></label>
+                        <input asp-for="Name" class="form-control" placeholder="Nguyễn Văn A" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Address" class="form-label fw-semibold"></label>
+                        <textarea asp-for="Address" rows="2" class="form-control" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành phố"></textarea>
+                        <span asp-validation-for="Address" class="text-danger"></span>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Email" class="form-label fw-semibold"></label>
+                            <input asp-for="Email" type="email" class="form-control" placeholder="example@gmail.com" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Mobile" class="form-label fw-semibold"></label>
+                            <input asp-for="Mobile" class="form-control" placeholder="0901234567" />
+                            <span asp-validation-for="Mobile" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="ReleaseDate" class="form-label fw-semibold"></label>
+                        <input asp-for="ReleaseDate" type="date" class="form-control" />
+                        <span asp-validation-for="ReleaseDate" class="text-danger"></span>
+                    </div>
+
+                    <div class="d-flex justify-content-between">
+                        <a asp-action="Cart" class="btn btn-outline-secondary">← Quay lại giỏ hàng</a>
+                        <button type="submit" class="btn btn-success btn-lg px-4 fw-semibold">Xác nhận đặt hàng</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card shadow-sm border-0 bg-light">
+            <div class="card-body p-4">
+                <h5 class="card-title fw-bold mb-3">Tóm tắt đơn hàng</h5>
+                @if (hoaDon?.ChiTietHoaDons != null)
+                {
+                    <ul class="list-group list-group-flush mb-3">
+                        @foreach (var item in hoaDon.ChiTietHoaDons)
+                        {
+                            var price = item.MovieObj?.Price ?? 0;
+                            <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent px-0">
+                                <div>
+                                    <div class="fw-semibold">@item.MovieObj?.Title</div>
+                                    <small class="text-muted">SL: @item.SoLuong × @price.ToString("N0") VNĐ</small>
+                                </div>
+                                <span class="fw-semibold">@((price * item.SoLuong).ToString("N0")) VNĐ</span>
+                            </li>
+                        }
+                    </ul>
+                    <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                        <span class="fs-5 fw-bold">Tổng thanh toán:</span>
+                        <span class="fs-5 fw-bold text-danger">@hoaDon.TongTien.ToString("N0") VNĐ</span>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

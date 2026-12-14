@@ -1,0 +1,75 @@
+@model _87242020355_TranNgocVanNghi.Models.HoaDon
+
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+}
+
+<h2 class="mb-3">Giỏ hàng của bạn</h2>
+<hr />
+
+@if (Model == null || Model.ChiTietHoaDons == null || !Model.ChiTietHoaDons.Any())
+{
+    <div class="alert alert-info py-4 text-center">
+        <p class="mb-3 fs-5">Giỏ hàng của bạn đang trống.</p>
+        <a asp-controller="Movies" asp-action="Index" class="btn btn-primary">Tiếp tục mua sắm</a>
+    </div>
+}
+else
+{
+    <div class="table-responsive shadow-sm rounded">
+        <table class="table table-hover align-middle mb-0">
+            <thead class="table-dark">
+                <tr>
+                    <th>Hình ảnh</th>
+                    <th>Sản phẩm</th>
+                    <th class="text-end">Đơn giá</th>
+                    <th class="text-center">Số lượng</th>
+                    <th class="text-end">Thành tiền</th>
+                    <th class="text-center">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.ChiTietHoaDons)
+                {
+                    var movie = item.MovieObj;
+                    var imgPath = string.IsNullOrWhiteSpace(movie?.PicturePath) ? "/images/no-image.jpg" : movie.PicturePath;
+                    var donGia = movie?.Price ?? 0;
+                    var thanhTien = donGia * item.SoLuong;
+                    <tr>
+                        <td style="width: 90px;">
+                            <img src="@imgPath" alt="@movie?.Title" class="rounded" style="width: 72px; height: 52px; object-fit: cover;" />
+                        </td>
+                        <td>
+                            <div class="fw-semibold">@movie?.Title</div>
+                            @if (movie?.GenreObj != null)
+                            {
+                                <small class="text-muted">@movie.GenreObj.Name</small>
+                            }
+                        </td>
+                        <td class="text-end">@donGia.ToString("N0") VNĐ</td>
+                        <td class="text-center">
+                            <span class="badge bg-secondary fs-6">@item.SoLuong</span>
+                        </td>
+                        <td class="text-end fw-semibold text-danger">@thanhTien.ToString("N0") VNĐ</td>
+                        <td class="text-center">
+                            <a asp-controller="Movies" asp-action="AddToCart" asp-route-id="@item.MaMovie" class="btn btn-outline-success btn-sm me-1">+1</a>
+                            <a asp-controller="Movies" asp-action="RemoveFromCart" asp-route-maMovies="@item.MaMovie" class="btn btn-outline-danger btn-sm">Xóa</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot class="table-light">
+                <tr>
+                    <td colspan="4" class="text-end fw-bold fs-5">Tổng cộng:</td>
+                    <td class="text-end fw-bold fs-5 text-danger">@Model.TongTien.ToString("N0") VNĐ</td>
+                    <td></td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mt-4">
+        <a asp-controller="Movies" asp-action="Index" class="btn btn-outline-secondary">← Tiếp tục mua sắm</a>
+        <a asp-controller="Movies" asp-action="Checkout" class="btn btn-success btn-lg px-4 fw-semibold">Tiến hành thanh toán →</a>
+    </div>
+}
