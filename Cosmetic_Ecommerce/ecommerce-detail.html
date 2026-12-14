@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi tiết sản phẩm — GlowUp Cosmetics</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 3.4.1 CDN -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- kartik-v/bootstrap-star-rating CSS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-star-rating/4.0.6/css/star-rating.min.css">
+  <!-- payalord/xZoom CSS CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xzoom@1.0.15/dist/xzoom.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-default navbar-fixed-top navbar-glowup">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#glowupNavbar" aria-expanded="false">
+          <span class="sr-only">Mở menu</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+
+        <!-- Logo mỹ phẩm -->
+        <a class="navbar-brand" href="ecommerce.html">
+          <span class="brand-logo-badge"><span class="glyphicon glyphicon-tint"></span></span>
+          <span class="brand-name-wrap">
+            <span class="brand-name-main">GlowUp</span>
+            <span class="brand-name-sub">Cosmetics</span>
+          </span>
+        </a>
+
+        <!-- Ô tìm kiếm Mobile (visible-xs-inline-block) -->
+        <form class="visible-xs-inline-block mobile-search-wrap js-search-form" role="search">
+          <div class="input-group input-group-sm">
+            <input type="text" class="form-control" placeholder="Tìm mỹ phẩm...">
+            <span class="input-group-btn">
+              <button class="btn btn-default" type="submit" aria-label="Tìm kiếm">
+                <span class="glyphicon glyphicon-search"></span>
+              </button>
+            </span>
+          </div>
+        </form>
+      </div>
+
+      <div class="collapse navbar-collapse" id="glowupNavbar">
+        <ul class="nav navbar-nav">
+          <li><a href="ecommerce.html">Trang chủ</a></li>
+          <li><a href="ecommerce.html?cat=cham-soc-da">Chăm sóc da</a></li>
+          <li><a href="ecommerce.html?cat=trang-diem">Trang điểm</a></li>
+          <li><a href="ecommerce.html?cat=chong-nang">Chống nắng</a></li>
+        </ul>
+
+        <!-- Ô tìm kiếm Desktop (hidden-xs) -->
+        <form class="navbar-form navbar-left hidden-xs navbar-search-desktop js-search-form" role="search">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Tìm serum, son, chống nắng...">
+            <span class="input-group-btn">
+              <button type="submit" class="btn btn-search" aria-label="Tìm kiếm">
+                <span class="glyphicon glyphicon-search"></span>
+              </button>
+            </span>
+          </div>
+        </form>
+
+        <ul class="nav navbar-nav navbar-right">
+          <li>
+            <a href="ecommerce-status.html" class="nav-icon-link" title="Giỏ hàng &amp; Đơn hàng của bạn">
+              <span class="glyphicon glyphicon-shopping-cart"></span>
+              <span class="badge cart-badge js-cart-count">4</span>
+              <span class="visible-xs-inline"> Giỏ hàng / Đơn hàng</span>
+            </a>
+          </li>
+          <li>
+            <a href="ecommerce-status.html" class="nav-icon-link" title="Tài khoản &amp; Trạng thái đơn hàng">
+              <span class="glyphicon glyphicon-user"></span>
+              <span class="visible-xs-inline"> Tài khoản</span>
+            </a>
+          </li>
+          <li>
+            <button type="button" class="btn btn-signin-nav navbar-btn js-signin-btn" data-toggle="modal" data-target="#signInModal">
+              <span class="glyphicon glyphicon-log-in"></span> Sign in
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <div class="container" id="productDetailPage">
+
+    <!-- Breadcrumb -->
+    <ol class="breadcrumb breadcrumb-glowup">
+      <li><a href="ecommerce.html"><span class="glyphicon glyphicon-home"></span> Trang chủ</a></li>
+      <li><a href="ecommerce.html#productSection">Sản phẩm mỹ phẩm</a></li>
+      <li class="active" id="breadcrumbProductName">Serum Vitamin C GlowUp 15% Brightening</li>
+    </ol>
+
+    <!-- Chi tiết sản phẩm (2 cột: col-sm-6 trái / col-sm-6 phải) -->
+    <div class="detail-card">
+      <div class="row">
+
+        <!-- CỘT TRÁI (col-sm-6): Thư viện xZoom (Ảnh chính + Hàng ảnh nhỏ xzoom-gallery) -->
+        <div class="col-sm-6">
+          <div class="xzoom-container">
+            <div class="main-image-box">
+              <img class="xzoom" id="mainProductImg"
+                   src="images/product-serum.jpg"
+                   xoriginal="images/hd/product-serum.jpg"
+                   alt="Serum Vitamin C GlowUp 15% Brightening">
+            </div>
+
+            <p class="xzoom-hint">
+              <span class="glyphicon glyphicon-zoom-in" style="color:#c2526a;"></span>
+              Rê chuột vào ảnh chính để phóng to chi tiết bao bì mỹ phẩm
+            </p>
+
+            <!-- Hàng 4 ảnh nhỏ xzoom-gallery -->
+            <div class="xzoom-thumbs" id="productThumbnails">
+              <a href="images/hd/product-serum.jpg">
+                <img class="xzoom-gallery" width="80" src="images/product-serum.jpg" xpreview="images/product-serum.jpg" alt="Ảnh sản phẩm chính">
+              </a>
+              <a href="images/hd/detail-texture.jpg">
+                <img class="xzoom-gallery" width="80" src="images/detail-texture.jpg" xpreview="images/detail-texture.jpg" alt="Kết cấu tinh chất">
+              </a>
+              <a href="images/hd/detail-flatlay.jpg">
+                <img class="xzoom-gallery" width="80" src="images/detail-flatlay.jpg" xpreview="images/detail-flatlay.jpg" alt="Chu trình chăm sóc da">
+              </a>
+              <a href="images/hd/product-moisturizer.jpg">
+                <img class="xzoom-gallery" width="80" src="images/product-moisturizer.jpg" xpreview="images/product-moisturizer.jpg" alt="Gợi ý kết hợp dưỡng ẩm">
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CỘT PHẢI (col-sm-6): Tên, Giá, Thành phần, Form chọn & Nút hành động -->
+        <div class="col-sm-6">
+          <span class="product-category-tag" id="detailCategoryTag">Serum dưỡng da • GlowUp Lab</span>
+          <h1 class="detail-title" id="detailTitle">Serum Vitamin C GlowUp 15% Brightening</h1>
+
+          <!-- Đánh giá sao bằng kartik-v/bootstrap-star-rating (readonly) -->
+          <div class="rating-inline-row" style="margin-bottom:10px;">
+            <input id="detailRatingInput" type="text" class="rating" value="4.9" data-min="0" data-max="5" data-step="0.1" data-size="xs" data-show-clear="false" data-show-caption="false" data-readonly="true" readonly>
+            <span class="rating-count-text" id="detailRatingText">4.9 / 5 (128 đánh giá)</span>
+            <span class="text-muted">|</span>
+            <span class="text-success small"><span class="glyphicon glyphicon-ok-circle"></span> Còn hàng chính hãng</span>
+          </div>
+
+          <!-- Giá -->
+          <div class="detail-price-box">
+            <span class="detail-price-sale" id="detailSalePrice">485.000đ</span>
+            <span class="detail-price-orig" id="detailOrigPrice">620.000đ</span>
+            <span class="label label-danger" id="detailDiscountBadge">-22%</span>
+          </div>
+
+          <p id="detailShortDesc" style="font-size:14px;color:#55484b;line-height:1.6;">
+            Tinh chất Vitamin C nguyên chất 15% giúp làm sáng da, mờ thâm nám và chống oxy hóa vượt trội.
+          </p>
+
+          <!-- Mô tả thành phần -->
+          <div class="ingredients-box">
+            <h4><span class="glyphicon glyphicon-leaf" style="color:#c2526a;"></span> Thành phần nổi bật &amp; Công dụng</h4>
+            <p id="detailIngredients">
+              L-Ascorbic Acid 15% (Vitamin C tinh khiết), Ferulic Acid 0.5%, Vitamin E (Tocopherol 1%), Hyaluronic Acid đa phân tử, Chiết xuất cam thảo và Niacinamide 2%. Không cồn khô, không paraben, phù hợp cho da xỉn màu và thâm mụn.
+            </p>
+          </div>
+
+          <!-- Form chọn cấu hình sản phẩm -->
+          <form id="addToCartForm">
+            <div class="row">
+              <!-- Số lượng (number) -->
+              <div class="col-xs-5 col-sm-4">
+                <div class="form-group">
+                  <label for="productQty">Số lượng</label>
+                  <input type="number" class="form-control" id="productQty" value="1" min="1" max="20" required>
+                </div>
+              </div>
+
+              <!-- Phân loại / Màu sắc (select) -->
+              <div class="col-xs-7 col-sm-8">
+                <div class="form-group">
+                  <label for="productVariantSelect">Phân loại / Màu sắc</label>
+                  <select class="form-control" id="productVariantSelect">
+                    <option value="Bản Tiêu chuẩn - Da thường & Hỗn hợp">Bản Tiêu chuẩn - Da thường &amp; Hỗn hợp</option>
+                    <option value="Bản Dịu nhẹ - Da nhạy cảm (10% C)">Bản Dịu nhẹ - Da nhạy cảm (10% C)</option>
+                    <option value="Bản Chuyên sâu - Giảm thâm nám (15% C + E)">Bản Chuyên sâu - Giảm thâm nám (15% C + E)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dung tích (btn-group: 30ml / 50ml / 100ml) -->
+            <div class="form-group">
+              <label style="display:block;">Dung tích</label>
+              <input type="hidden" id="selectedVolumeInput" value="30ml">
+              <div class="btn-group volume-btn-group" role="group" id="volumeBtnGroup" aria-label="Chọn dung tích">
+                <button type="button" class="btn btn-default active" data-volume="30ml">30ml</button>
+                <button type="button" class="btn btn-default" data-volume="50ml">50ml</button>
+                <button type="button" class="btn btn-default" data-volume="100ml">100ml</button>
+              </div>
+            </div>
+
+            <!-- Nút Contact Seller & Add to Cart -->
+            <div class="detail-actions">
+              <button type="button" class="btn btn-brand-outline" data-toggle="modal" data-target="#contactSellerModal">
+                <span class="glyphicon glyphicon-comment"></span> Contact Seller
+              </button>
+              <button type="submit" class="btn btn-brand">
+                <span class="glyphicon glyphicon-shopping-cart"></span> Add to Cart
+              </button>
+              <a href="ecommerce-status.html" class="btn btn-default">
+                <span class="glyphicon glyphicon-list-alt"></span> Xem đơn hàng
+              </a>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div><!-- /.detail-card -->
+
+    <!-- ==================== LEAVE A REVIEW & DANH SÁCH BÌNH LUẬN ==================== -->
+    <div class="reviews-card">
+      <div class="row">
+
+        <!-- Form Leave a Review -->
+        <div class="col-md-5">
+          <h3 style="margin-top:0;margin-bottom:14px;">Leave a Review</h3>
+          <p class="text-muted small">Chia sẻ trải nghiệm thực tế của bạn về sản phẩm để giúp cộng đồng làm đẹp GlowUp lựa chọn tốt hơn.</p>
+
+          <form id="leaveReviewForm">
+            <div class="form-group review-rating-picker">
+              <label for="reviewRatingValue">Đánh giá của bạn (chọn sao)</label>
+              <div>
+                <input id="reviewRatingValue" type="text" class="rating" value="5" data-min="0" data-max="5" data-step="1" data-size="xs" data-show-clear="false" data-show-caption="false">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reviewerName">Họ và tên</label>
+              <input type="text" class="form-control" id="reviewerName" placeholder="VD: Nguyễn Minh Anh" required>
+            </div>
+
+            <div class="form-group">
+              <label for="reviewComment">Nhận xét chi tiết</label>
+              <textarea class="form-control" id="reviewComment" rows="4" placeholder="Cảm nhận về kết cấu, mùi hương, hiệu quả trên da..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-brand">
+              <span class="glyphicon glyphicon-send"></span> Gửi đánh giá
+            </button>
+          </form>
+        </div>
+
+        <!-- Danh sách bình luận của khách hàng -->
+        <div class="col-md-7">
+          <h3 style="margin-top:0;margin-bottom:14px;">Đánh giá từ khách hàng</h3>
+
+          <div id="customerReviewsList">
+            <!-- Bình luận 1 -->
+            <div class="review-item">
+              <div class="media">
+                <div class="media-left">
+                  <span class="review-avatar">T</span>
+                </div>
+                <div class="media-body">
+                  <div class="clearfix">
+                    <strong class="pull-left">Trần Thảo Vy</strong>
+                    <span class="text-muted pull-right small">2 ngày trước</span>
+                  </div>
+                  <div class="rating-inline-row" style="margin:4px 0 6px;">
+                    <input type="text" class="rating" value="5" data-min="0" data-max="5" data-step="0.5" data-size="xs" data-show-clear="false" data-show-caption="false" data-readonly="true" readonly>
+                    <span class="rating-count-text">Phân loại: 50ml • Đã mua hàng</span>
+                  </div>
+                  <p class="text-muted" style="margin-bottom:0;line-height:1.6;">
+                    Kết cấu thấm cực nhanh, không hề bị bết dính hay châm chích trên da nhạy cảm. Mình dùng được 3 tuần thấy vết thâm mụn mờ rõ rệt và da sáng đều màu hơn hẳn. Giao hàng của GlowUp đóng gói chống sốc rất kỹ!
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bình luận 2 -->
+            <div class="review-item">
+              <div class="media">
+                <div class="media-left">
+                  <span class="review-avatar">H</span>
+                </div>
+                <div class="media-body">
+                  <div class="clearfix">
+                    <strong class="pull-left">Lê Hoàng Ngân</strong>
+                    <span class="text-muted pull-right small">1 tuần trước</span>
+                  </div>
+                  <div class="rating-inline-row" style="margin:4px 0 6px;">
+                    <input type="text" class="rating" value="5" data-min="0" data-max="5" data-step="0.5" data-size="xs" data-show-clear="false" data-show-caption="false" data-readonly="true" readonly>
+                    <span class="rating-count-text">Phân loại: 30ml • Đã mua hàng</span>
+                  </div>
+                  <p class="text-muted" style="margin-bottom:0;line-height:1.6;">
+                    Sản phẩm chính hãng có tem đầy đủ, date còn rất mới. Dùng buổi sáng trước lớp kem chống nắng giúp da căng bóng khỏe khoắn cả ngày. Sẽ quay lại mua chai 100ml cho tiết kiệm!
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bình luận 3 -->
+            <div class="review-item">
+              <div class="media">
+                <div class="media-left">
+                  <span class="review-avatar">P</span>
+                </div>
+                <div class="media-body">
+                  <div class="clearfix">
+                    <strong class="pull-left">Phạm Quỳnh Chi</strong>
+                    <span class="text-muted pull-right small">2 tuần trước</span>
+                  </div>
+                  <div class="rating-inline-row" style="margin:4px 0 6px;">
+                    <input type="text" class="rating" value="4" data-min="0" data-max="5" data-step="0.5" data-size="xs" data-show-clear="false" data-show-caption="false" data-readonly="true" readonly>
+                    <span class="rating-count-text">Phân loại: 30ml • Đã mua hàng</span>
+                  </div>
+                  <p class="text-muted" style="margin-bottom:0;line-height:1.6;">
+                    Nhân viên tư vấn rất nhiệt tình qua mục Contact Seller, hướng dẫn bảo quản trong ngăn mát tủ lạnh để giữ chất lượng tốt nhất. Rất hài lòng với trải nghiệm mua sắm tại GlowUp Cosmetics.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div><!-- /#customerReviewsList -->
+        </div>
+
+      </div>
+    </div><!-- /.reviews-card -->
+
+    <!-- Gợi ý sản phẩm khác để bấm chuyển mượt mà -->
+    <div style="margin-bottom:24px;">
+      <div class="section-header-bar">
+        <h3>Sản phẩm gợi ý kết hợp</h3>
+        <a href="ecommerce.html" class="small">&laquo; Quay lại tất cả sản phẩm</a>
+      </div>
+      <div class="row">
+        <div class="col-xs-6 col-sm-3">
+          <div class="thumbnail product-card">
+            <span class="badge-discount">-19%</span>
+            <span class="badge-status badge-status-bestseller">BEST SELLER</span>
+            <div class="product-img-wrap">
+              <a href="ecommerce-detail.html?id=kem-chong-nang-anessa"><img src="images/product-sunscreen.jpg" alt="Anessa" style="height:170px;"></a>
+            </div>
+            <div class="caption">
+              <h5 style="font-weight:700;margin-top:0;"><a href="ecommerce-detail.html?id=kem-chong-nang-anessa">Kem chống nắng Anessa</a></h5>
+              <span class="price-sale" style="font-size:15px;">545.000đ</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-xs-6 col-sm-3">
+          <div class="thumbnail product-card">
+            <span class="badge-discount">-21%</span>
+            <span class="badge-status badge-status-new">NEW</span>
+            <div class="product-img-wrap">
+              <a href="ecommerce-detail.html?id=nuoc-tay-trang-bioderma"><img src="images/product-micellar.jpg" alt="Bioderma" style="height:170px;"></a>
+            </div>
+            <div class="caption">
+              <h5 style="font-weight:700;margin-top:0;"><a href="ecommerce-detail.html?id=nuoc-tay-trang-bioderma">Tẩy trang Bioderma</a></h5>
+              <span class="price-sale" style="font-size:15px;">389.000đ</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-xs-6 col-sm-3">
+          <div class="thumbnail product-card">
+            <span class="badge-discount">-20%</span>
+            <span class="badge-status badge-status-new">NEW</span>
+            <div class="product-img-wrap">
+              <a href="ecommerce-detail.html?id=son-kem-li-3ce"><img src="images/product-lipstick.jpg" alt="3CE" style="height:170px;"></a>
+            </div>
+            <div class="caption">
+              <h5 style="font-weight:700;margin-top:0;"><a href="ecommerce-detail.html?id=son-kem-li-3ce">Son kem lì 3CE</a></h5>
+              <span class="price-sale" style="font-size:15px;">289.000đ</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-xs-6 col-sm-3">
+          <div class="thumbnail product-card">
+            <span class="badge-discount">-21%</span>
+            <span class="badge-status badge-status-new">NEW</span>
+            <div class="product-img-wrap">
+              <a href="ecommerce-detail.html?id=sua-rua-mat-la-roche-posay"><img src="images/product-cleanser.jpg" alt="La Roche-Posay" style="height:170px;"></a>
+            </div>
+            <div class="caption">
+              <h5 style="font-weight:700;margin-top:0;"><a href="ecommerce-detail.html?id=sua-rua-mat-la-roche-posay">SRM La Roche-Posay</a></h5>
+              <span class="price-sale" style="font-size:15px;">415.000đ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /.container -->
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer-glowup">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-4">
+          <h4>GlowUp Cosmetics</h4>
+          <p>Hệ thống bán lẻ mỹ phẩm chính hãng chuẩn da liễu. Cam kết 100% nguồn gốc minh bạch và tư vấn chu trình dưỡng da cá nhân hóa.</p>
+        </div>
+        <div class="col-sm-4">
+          <h4>Liên kết nhanh</h4>
+          <ul class="list-unstyled">
+            <li><a href="ecommerce.html">Trang chủ cửa hàng</a></li>
+            <li><a href="ecommerce-detail.html?id=serum-vitamin-c">Chi tiết sản phẩm nổi bật</a></li>
+            <li><a href="ecommerce-status.html">Tra cứu trạng thái đơn hàng</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4">
+          <h4>Hỗ trợ khách hàng</h4>
+          <p><span class="glyphicon glyphicon-earphone"></span> Hotline: 1900 6868 (8:00 – 21:00)</p>
+          <p><span class="glyphicon glyphicon-envelope"></span> Email: cskh@glowupcosmetics.vn</p>
+          <p><span class="glyphicon glyphicon-map-marker"></span> 128 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh</p>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        &copy; 2026 GlowUp Cosmetics. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CONTACT SELLER MODAL ==================== -->
+  <div class="modal fade" id="contactSellerModal" tabindex="-1" role="dialog" aria-labelledby="contactSellerLabel">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Đóng"><span aria-hidden="true">&times;</span></button>
+          <h4 class="modal-title" id="contactSellerLabel">Nhắn tin tư vấn — GlowUp Cosmetics</h4>
+        </div>
+        <form id="contactSellerForm">
+          <div class="modal-body">
+            <p class="small text-muted">Sản phẩm đang quan tâm: <strong id="contactSellerProduct" style="color:#c2526a;"></strong></p>
+            <div class="form-group">
+              <label for="sellerMsgText">Câu hỏi của bạn</label>
+              <textarea class="form-control" id="sellerMsgText" rows="4" placeholder="VD: Da hỗn hợp thiên dầu dùng dung tích nào phù hợp ạ?" required></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal">Đóng</button>
+            <button type="submit" class="btn btn-brand">Gửi tin nhắn</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SIGN IN MODAL ==================== -->
+  <div class="modal fade" id="signInModal" tabindex="-1" role="dialog" aria-labelledby="signInModalLabel">
+    <div class="modal-dialog modal-sm" role="document" style="max-width:400px;width:92%;">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Đóng"><span aria-hidden="true">&times;</span></button>
+          <h4 class="modal-title" id="signInModalLabel">Đăng nhập GlowUp Cosmetics</h4>
+        </div>
+        <form id="signInForm">
+          <div class="modal-body">
+            <div class="form-group">
+              <label for="loginEmail">Email tài khoản</label>
+              <input type="email" class="form-control" id="loginEmail" placeholder="ngocanh@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="loginPassword">Mật khẩu</label>
+              <input type="password" class="form-control" id="loginPassword" placeholder="Nhập mật khẩu..." required>
+            </div>
+            <div class="checkbox">
+              <label><input type="checkbox" checked> Ghi nhớ đăng nhập</label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal">Hủy</button>
+            <button type="submit" class="btn btn-brand">Đăng nhập</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery 1.12.4 & Bootstrap 3.4.1 JS CDN -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <!-- kartik-v/bootstrap-star-rating JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-star-rating/4.0.6/js/star-rating.min.js"></script>
+  <!-- payalord/xZoom JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/xzoom@1.0.15/dist/xzoom.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
