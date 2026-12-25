@@ -5,4 +5,5 @@ publish.zip
 .vs/
 *.user
 *.suo
+~$*.docx
 appsettings.Production.json
