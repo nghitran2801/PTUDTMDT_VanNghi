@@ -1,14 +1,16 @@
-# Bài tập cá nhân ASP.NET Core MVC (.NET 10) – Vân Nghi CineStore
+# Bài tập cá nhân ASP.NET Core MVC (.NET 10) – Trần Ngọc Vân Nghi 87242020355
 
 - **Họ và tên:** Trần Ngọc Vân Nghi
 - **MSSV:** 87242020355
 - **Lớp học phần:** 26C3INF50902701 – Phát triển ứng dụng Thương mại điện tử (UEH)
 - **Tên dự án:** `87242020355_TranNgocVanNghi`
+- **Link Website Public (Somee.com):** http://vannghicine.somee.com
+- **Link GitHub Repository:** https://github.com/nghitran2801/PTUDTMDT_VanNghi/tree/main/ASP-CORE
 
 ---
 
 ## 1. Mục tiêu
-Xây dựng hoàn chỉnh ứng dụng Web Thương mại điện tử (**Vân Nghi CineStore** – Cửa hàng Đĩa Phim 4K Blu-ray & Bản quyền Số) bằng **ASP.NET Core MVC (.NET 10)**, kết nối cơ sở dữ liệu **Microsoft SQL Server**, tích hợp **ASP.NET Core Identity**, **Validation tùy chỉnh**, **Upload hình ảnh**, **Giỏ hàng bằng Session**, **Thanh toán lưu hóa đơn** và **Gửi email xác nhận đơn hàng qua Gmail SMTP**, sẵn sàng triển khai (publish) lên hosting **Somee.com**.
+Xây dựng hoàn chỉnh ứng dụng Web Thương mại điện tử (**Trần Ngọc Vân Nghi 87242020355** – Cửa hàng Đĩa Phim 4K Blu-ray & Bản quyền Số) bằng **ASP.NET Core MVC (.NET 10)**, kết nối cơ sở dữ liệu **Microsoft SQL Server**, tích hợp **ASP.NET Core Identity**, **Validation tùy chỉnh**, **Upload hình ảnh**, **Giỏ hàng bằng Session**, **Thanh toán lưu hóa đơn** và **Gửi email xác nhận đơn hàng qua Gmail SMTP**, sẵn sàng triển khai (publish) lên hosting **Somee.com**.
 
 ---
 
@@ -32,7 +34,7 @@ Xây dựng hoàn chỉnh ứng dụng Web Thương mại điện tử (**Vân N
 5. **Giao diện lưới sản phẩm Bootstrap**: hiển thị ảnh bìa, thể loại, đánh giá sao, giá bán và nút **Mua**.
 6. **Giỏ hàng bằng Session**: thêm/xóa sản phẩm, tự động tính lại `TongTien`, hiển thị tóm tắt số lượng & tổng tiền (`Summary.cshtml`) luôn hiện trên thanh điều hướng.
 7. **Thanh toán (`Checkout`) & Gửi Email xác nhận**: kiểm tra giỏ rỗng, lưu `HoaDon`, `ChiTietHoaDon`, `ShippingDetail` vào SQL Server trước, gửi email HTML (có `WebUtility.HtmlEncode`) và xóa Session `"HoaDon"` sau khi hoàn tất.
-8. **Dữ liệu cửa hàng mặc định**: tự động khởi tạo 4 thể loại và 6 sản phẩm (giá >= 5.000 VNĐ, ngày phát hành tương lai 2027) thông qua `DbInitializer`.
+8. **Dữ liệu cửa hàng mặc định:** tự động khởi tạo 4 thể loại (*Chính kịch*, *Phiêu lưu*, *Khoa học viễn tưởng*, *Hoạt hình & Gia đình*) và 9 sản phẩm kèm 9 poster điện ảnh riêng (giá >= 5.000 VNĐ, ngày phát hành tương lai 2027) thông qua `DbInitializer`.
 
 ---
 

@@ -361,7 +361,7 @@ namespace _87242020355_TranNgocVanNghi.Controllers
 
             // 2. Tạo nội dung email HTML (có HtmlEncode chống HTML injection) và gửi xác nhận
             var sb = new StringBuilder();
-            sb.Append("<h2>Xác nhận đơn hàng #" + hoaDonDb.MaHoaDon + " - Vân Nghi CineStore</h2>");
+            sb.Append("<h2>Xác nhận đơn hàng #" + hoaDonDb.MaHoaDon + " - Trần Ngọc Vân Nghi 87242020355</h2>");
             sb.Append("<p>Xin chào <strong>" + WebUtility.HtmlEncode(detail.Name) + "</strong>,</p>");
             sb.Append("<p>Cảm ơn bạn đã đặt hàng. Thông tin giao hàng của bạn:</p>");
             sb.Append("<ul>");
@@ -381,11 +381,11 @@ namespace _87242020355_TranNgocVanNghi.Controllers
             }
             sb.Append($"</tbody><tfoot><tr><td colspan='3' align='right'><strong>Tổng cộng:</strong></td><td align='right'><strong>{hoaDonDb.TongTien:N0} VNĐ</strong></td></tr></tfoot>");
             sb.Append("</table>");
-            sb.Append("<p style='margin-top:16px;color:#555;'>Trân trọng,<br/>Vân Nghi CineStore (87242020355 – Trần Ngọc Vân Nghi)</p>");
+            sb.Append("<p style='margin-top:16px;color:#555;'>Trân trọng,<br/>Trần Ngọc Vân Nghi 87242020355</p>");
 
             var (emailSent, emailMsg) = await _emailService.SendEmailAsync(
                 detail.Email,
-                $"Xác nhận đơn hàng #{hoaDonDb.MaHoaDon} - Vân Nghi CineStore",
+                $"Xác nhận đơn hàng #{hoaDonDb.MaHoaDon} - Trần Ngọc Vân Nghi 87242020355",
                 sb.ToString());
 
             // 3. Xóa giỏ hàng khỏi Session

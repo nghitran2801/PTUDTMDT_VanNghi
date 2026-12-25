@@ -33,7 +33,7 @@ namespace _87242020355_TranNgocVanNghi.Extension
             {
                 using var message = new MailMessage
                 {
-                    From = new MailAddress(fromAddress, "Vân Nghi CineStore - UEH", Encoding.UTF8),
+                    From = new MailAddress(fromAddress, "Trần Ngọc Vân Nghi 87242020355 - UEH", Encoding.UTF8),
                     Subject = subject,
                     SubjectEncoding = Encoding.UTF8,
                     Body = htmlBody,
